@@ -1,295 +1,365 @@
  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:071A35,70:003B5C,100:00E5FF&text=MATHEUS%20OTHO&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=APPLICATION%20SECURITY%20%7C%20DEVSECOPS%20%7C%20SOFTWARE%20SECURITY&descSize=13&descColor=00E5FF&descAlignY=58&animation=fadeIn" />
+<!-- ======================================================= -->
+<!-- MATRIX HEADER -->
+<!-- ======================================================= -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2200&pause=700&color=00E5FF&center=true&vCenter=true&width=850&lines=%3E+Initializing+security+environment...;%3E+Exploring+Application+Security;%3E+Building+secure+software+%26+automation;%3E+Learning+%7C+Building+%7C+Securing" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,25:001A00,55:003B00,100:00FF41&height=250&section=header&text=MATHEUS%20OTHO&fontSize=58&fontColor=00FF41&fontAlignY=38&desc=APPLICATION%20SECURITY%20%7C%20DEVSECOPS&descSize=17&descColor=FFFFFF&descAlignY=60&animation=twinkling" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/FOCUS-APPLICATION_SECURITY-00E5FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/FOCUS-DEVSECOPS-00E5FF?style=for-the-badge&labelColor=020617"/>
-<img src="https://img.shields.io/badge/STATUS-OPEN_TO_INTERNSHIPS-00FF9C?style=for-the-badge&labelColor=020617"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&duration=1800&pause=500&color=00FF41&center=true&vCenter=true&width=850&lines=%3E+ACCESSING+SECURE+ENVIRONMENT...;%3E+IDENTITY%3A+MATHEUS+OTHO;%3E+SPECIALIZATION%3A+APPLICATION+SECURITY;%3E+MISSION%3A+SECURE+THE+SOFTWARE+LIFECYCLE;%3E+THINK+SECURE.+CODE+SECURE.+DEPLOY+SECURE." />
 
 <br/><br/>
 
-<a href="https://github.com/MatheusOtho">
-<img src="https://komarev.com/ghpvc/?username=MatheusOtho&style=for-the-badge&color=00E5FF&label=PROFILE+VISITORS"/>
-</a>
+<img src="https://img.shields.io/badge/CLASSIFICATION-CYBERSECURITY-00FF41?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/DOMAIN-APPSEC-00FF41?style=for-the-badge&labelColor=000000"/>
+<img src="https://img.shields.io/badge/DOMAIN-DEVSECOPS-00FF41?style=for-the-badge&labelColor=000000"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=MatheusOtho&style=for-the-badge&color=00FF41&label=SYSTEM+VISITORS"/>
 
 </div>
 
 ---
 
-<h2 align="center">◈ SYSTEM IDENTITY ◈</h2>
+<div align="center">
 
-```console
-┌──[ matheus@cybersecurity ]──────────────────────────────┐
-│                                                         │
-│  $ whoami                                               │
-│                                                         │
-│  Name       : Matheus Otho                              │
-│  Role       : Cybersecurity Student                    │
-│  Education  : FIAP | UniFECAF                           │
-│  Focus      : Application Security & DevSecOps          │
-│  Location   : São Paulo, Brazil                         │
-│  Languages  : Portuguese (Native) | English (Pre-Intermediate) │
-│                                                         │
-│  $ cat mission.txt                                      │
-│                                                         │
-│  Integrating security into software development,       │
-│  exploring vulnerabilities, and building more          │
-│  resilient applications through continuous learning.  │
-│                                                         │
-└─────────────────────────────────────────────────────────┘
+```text
+╔══════════════════════════════════════════════════════════════════╗
+║                     SYSTEM INITIALIZED                          ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  USER       : MATHEUS OTHO                                       ║
+║  ROLE       : CYBERSECURITY STUDENT / DEVELOPER                  ║
+║  SPECIALTY  : APPLICATION SECURITY & DEVSECOPS                   ║
+║  LOCATION   : SÃO PAULO, BRAZIL                                  ║
+║  STATUS     : CONTINUOUS LEARNING                                ║
+║                                                                  ║
+║  OBJECTIVE  : BUILDING SECURE SOFTWARE                           ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
 ```
 
-<h2 align="center">◈ ABOUT ME ◈</h2>
+</div>
 
-I'm a Cybersecurity student at **FIAP** and an **Analysis and Systems Development student at UniFECAF**, passionate about the intersection of software engineering and information security.
+# `01` // WHOAMI
 
-My professional goal is to pursue a career in **Application Security (AppSec) and DevSecOps**, focusing on identifying vulnerabilities, developing secure applications, and integrating security practices throughout the Software Development Lifecycle (SDLC).
+<img align="right" width="290" src="https://media.giphy.com/media/3o7aD2saalBwwftBIY/giphy.gif" />
 
-I believe security should not be an afterthought. It should be part of the development process from the very beginning.
+I'm a **Cybersecurity student at FIAP** and an **Analysis and Systems Development student at UniFECAF**, focused on the intersection of software development and information security.
 
-Currently focused on:
+My professional direction is **Application Security (AppSec) and DevSecOps**, with a strong interest in secure coding, vulnerability identification, security automation and integrating security practices into the Software Development Lifecycle (SDLC).
 
-- Application Security and OWASP Top 10.
-- Python programming and automation.
-- Linux systems and networking fundamentals.
-- REST API development and security.
-- Git, GitHub and development workflows.
-- Secure Software Development Lifecycle (SSDLC).
+I also have practical experience supporting IT operations and developing web solutions in a business environment.
 
-<h2 align="center">◈ TECHNICAL ARSENAL ◈</h2>
+### CURRENT INTERESTS
+
+- Application Security & Secure Coding
+- OWASP Top 10 & Web Vulnerabilities
+- DevSecOps & Security Automation
+- REST API Security
+- Linux & Networking
+- Secure Software Development Lifecycle
+
+<br clear="right"/>
+
+---
+
+# `02` // THE TECHNICAL ARSENAL
 
 <div align="center">
 
-**PROGRAMMING LANGUAGES**
+### `PROGRAMMING LANGUAGES`
 
 <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark" />
 
 <br/><br/>
 
-**DEVELOPMENT & FRAMEWORKS**
+### `DEVELOPMENT & FRAMEWORKS`
 
-<img src="https://skillicons.dev/icons?i=react,typescript,tailwind,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=react,typescript,tailwind,git,github&theme=dark" />
 
 <br/><br/>
 
-**SYSTEMS & DATABASES**
+### `OPERATING SYSTEMS & DATABASES`
 
-<img src="https://skillicons.dev/icons?i=linux,bash,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,bash,mysql,vscode&theme=dark" />
 
 </div>
 
-<h3 align="center">SECURITY KNOWLEDGE</h3>
+### SECURITY KNOWLEDGE
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/OWASP_TOP_10-Current_Learning-00E5FF?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/NETWORKING-Fundamentals-00E5FF?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/API_SECURITY-Exploring-00E5FF?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/LINUX-Hands_On-00E5FF?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/PYTHON-Automation-00E5FF?style=flat-square&labelColor=020617"/>
+<img src="https://img.shields.io/badge/OWASP_TOP_10-Learning-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/PYTHON-Automation-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/LINUX-Environment-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/REST_APIs-Development-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/GIT-Version_Control-00FF41?style=flat-square&labelColor=000000"/>
+<img src="https://img.shields.io/badge/NETWORKING-Fundamentals-00FF41?style=flat-square&labelColor=000000"/>
 
 </div>
 
-<h2 align="center">◈ FEATURED PROJECTS ◈</h2>
+---
+
+# `03` // OPERATIONAL PROJECTS
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2500&pause=800&color=00FF41&center=true&vCenter=true&width=650&lines=%3E+SCANNING+REPOSITORIES...;%3E+LOADING+DEVELOPMENT+PROJECTS...;%3E+PROJECTS+FOUND%3A+03" />
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">01 / StudySec AI</h3>
-
 <div align="center">
+
+### `01 // STUDYSEC AI`
+
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/STREAMLIT-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+
 </div>
 
-An AI-powered study assistant designed to support programming and cybersecurity learning.
+An AI-powered assistant designed to support programming and cybersecurity studies.
 
-- Interactive chat interface.
-- Python-based application.
+**Technical highlights:**
+
+- Python application development.
+- Streamlit user interface.
 - AI integration.
-- Streamlit interface.
+- Interactive chat experience.
+- Performance optimization.
+
+**Focus:** Python development and AI applications.
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">02 / ColetorVagasAna</h3>
-
 <div align="center">
+
+### `02 // JOB AUTOMATION`
+
 <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
+
 </div>
 
-An automated job collection and notification system built with Python.
+Automated job collection and email notification system.
+
+**Technical highlights:**
 
 - Adzuna API integration.
-- Automated email notifications.
-- Scheduled GitHub Actions workflows.
-- Job search automation.
+- Automated job searches.
+- Gmail notifications.
+- GitHub Actions workflows.
+- Scheduled execution.
 
-<div align="center">
-
-<a href="https://github.com/MatheusOtho/ColetorVagasAna">VIEW PROJECT →</a>
-
-</div>
+**Repository:** [ColetorVagasAna](https://github.com/MatheusOtho/ColetorVagasAna)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3 align="center">03 / Fiberglass Site</h3>
-
 <div align="center">
+
+### `03 // FIBERGLASS WEB`
+
 <img src="https://img.shields.io/badge/REACT-61DAFB?style=flat-square&logo=react&logoColor=black"/>
 <img src="https://img.shields.io/badge/TYPESCRIPT-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
 <img src="https://img.shields.io/badge/TAILWIND-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-</div>
-
-A professional website developed for Otho Esculturas.
-
-- Responsive web development.
-- Component-based architecture.
-- Modern user interface.
-- Deployment with Vercel.
-
-<div align="center">
-
-<a href="https://github.com/MatheusOtho/fiberglass-site">VIEW PROJECT →</a>
 
 </div>
+
+Professional website developed for Otho Esculturas.
+
+**Technical highlights:**
+
+- React component architecture.
+- TypeScript development.
+- Responsive interface.
+- Git and GitHub workflows.
+- Vercel deployment.
+
+**Repository:** [Fiberglass Site](https://github.com/MatheusOtho/fiberglass-site)
 
 </td>
 <td width="50%" valign="top">
 
-<h3 align="center">04 / Cybersecurity Lab</h3>
-
 <div align="center">
+
+### `04 // CYBERSECURITY JOURNEY`
+
+<img src="https://img.shields.io/badge/CYBERSECURITY-00FF41?style=flat-square&logo=hackthebox&logoColor=black"/>
 <img src="https://img.shields.io/badge/LINUX-FCC624?style=flat-square&logo=linux&logoColor=black"/>
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
+
 </div>
 
-A growing collection of practical cybersecurity exercises and technical studies.
+An ongoing learning path focused on application security and secure software development.
 
-- Linux environments.
-- Networking fundamentals.
-- Security concepts.
-- Python experiments.
+**Current study areas:**
+
+- OWASP Top 10.
+- Linux fundamentals.
+- Networking.
+- Python automation.
+- Web application security.
+
+**Focus:** Developing practical security knowledge.
 
 </td>
 </tr>
 </table>
 
-<h2 align="center">◈ EDUCATION & CERTIFICATIONS ◈</h2>
+---
+
+# `04` // PROFESSIONAL EXPERIENCE
+
+### `IT SUPPORT & WEB DEVELOPMENT`
+
+**Otho Esculturas** | June 2026 – Present
+
+- IT support and hardware/software troubleshooting.
+- Development and maintenance of the company's website.
+- React, JavaScript, HTML, CSS and Tailwind CSS.
+- Git and GitHub version control.
+- Inventory management and operational data organization.
+- Support for digital marketing activities.
+
+### `FINANCIAL ADMINISTRATION APPRENTICE`
+
+**Tibério Construções S/A** | February 2026 – May 2026
+
+- Financial spreadsheets and reporting.
+- Invoice verification and document organization.
+- Bank-related administrative operations.
+- Contract and financial document review.
+- Administrative process support.
+
+---
+
+# `05` // EDUCATION & CERTIFICATIONS
+
+<div align="center">
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-**ACADEMIC EDUCATION**
+<img src="https://img.shields.io/badge/FIAP-000000?style=for-the-badge&logoColor=00FF41"/>
 
-🎓 **FIAP**
-
-Cybersecurity
+**CYBERSECURITY**
 
 2026 – 2028 (Expected)
 
-🎓 **UniFECAF**
-
-Analysis and Systems Development
-
-In progress
-
-🎓 **ETEC**
-
-Technical Degree in Business Administration
-
 </td>
-<td width="50%" valign="top">
+<td align="center" width="50%">
 
-**CERTIFICATIONS & COURSES**
+<img src="https://img.shields.io/badge/UniFECAF-000000?style=for-the-badge&logoColor=00FF41"/>
 
-🏅 Cisco Networking Academy
+**ANALYSIS AND SYSTEMS DEVELOPMENT**
 
-Introduction to Cybersecurity
-
-🏅 SENAI
-
-Advanced Excel
+In Progress
 
 </td>
 </tr>
 </table>
 
-<h2 align="center">◈ GITHUB PERFORMANCE ◈</h2>
+</div>
+
+### CERTIFICATIONS & TRAINING
+
+| Institution | Course |
+|:---|:---|
+| Cisco Networking Academy | Introduction to Cybersecurity |
+| SENAI | Advanced Excel |
+| ETEC | Technical Degree in Business Administration |
+
+---
+
+# `06` // GITHUB SYSTEM MONITOR
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&hide_border=true&bg_color=020617&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&ring_color=00E5FF&include_all_commits=true"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=2000&pause=1000&color=00FF41&center=true&vCenter=true&width=550&lines=%3E+MONITORING+REPOSITORY+ACTIVITY...;%3E+ANALYZING+DEVELOPMENT+METRICS...;%3E+SYSTEM+MONITORING+ACTIVE." />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&hide_border=true&bg_color=020617&title_color=00E5FF&text_color=C9D1D9"/>
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&hide_border=true&bg_color=000000&title_color=00FF41&icon_color=00FF41&text_color=FFFFFF&ring_color=00FF41&include_all_commits=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&hide_border=true&bg_color=000000&title_color=00FF41&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=MatheusOtho&theme=transparent&hide_border=true&background=020617&ring=00E5FF&fire=00E5FF&currStreakLabel=00E5FF&sideLabels=00E5FF&dates=64748B"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=MatheusOtho&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=777777"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusOtho&bg_color=020617&color=00E5FF&line=00E5FF&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusOtho&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true&custom_title=SYSTEM%20ACTIVITY%20%2F%2F%20CONTRIBUTION%20LOG"/>
 
 </div>
 
-<h2 align="center">◈ CURRENT OBJECTIVES ◈</h2>
+---
 
-```yaml
-current_status:
-  learning:
-    - Application Security
-    - OWASP Top 10
-    - Python Automation
-    - Linux & Networking
-    - REST API Security
-
-  exploring:
-    - Secure Software Development
-    - DevSecOps Practices
-    - CI/CD Security
-    - Vulnerability Assessment
-
-  career_goal:
-    - AppSec Internship
-    - DevSecOps Internship
-    - Software Security
-
-  philosophy: "Build Secure. Think Ahead. Keep Learning."
-```
-
-<h2 align="center">◈ LET'S CONNECT ◈</h2>
+# `07` // CURRENT MISSION
 
 <div align="center">
 
+```text
+[ MISSION CONTROL ]
+
+TARGET: APPLICATION SECURITY / DEVSECOPS
+
+[01] Deepen Python programming skills
+[02] Master Linux and networking fundamentals
+[03] Study OWASP Top 10 vulnerabilities
+[04] Explore REST API security
+[05] Understand secure development practices
+[06] Explore CI/CD security automation
+[07] Build practical cybersecurity projects
+
+MISSION STATUS: IN PROGRESS
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2200&pause=700&color=00FF41&center=true&vCenter=true&width=700&lines=THE+GOAL+IS+NOT+JUST+TO+WRITE+CODE.;THE+GOAL+IS+TO+WRITE+SECURE+CODE." />
+
+</div>
+
+---
+
+# `08` // ESTABLISH CONNECTION
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:001A00,50:003B00,100:000000&height=100&section=header&text=LET'S%20BUILD%20SOMETHING%20SECURE&fontSize=22&fontColor=00FF41&animation=fadeIn"/>
+
+<br/>
+
+I'm interested in **Application Security, DevSecOps, software engineering and cybersecurity internship opportunities**.
+
+Feel free to connect or reach out.
+
+<br/>
+
 <a href="https://github.com/MatheusOtho">
-<img src="https://img.shields.io/badge/GITHUB-020617?style=for-the-badge&logo=github&logoColor=00E5FF"/>
+<img src="https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=000000"/>
 </a>
 
 <a href="mailto:matheusotho@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+<img src="https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=000000"/>
 </a>
 
 <br/><br/>
 
-**Interested in cybersecurity, software security, and collaborative projects? Let's connect.**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=1000&color=00FF41&center=true&vCenter=true&width=650&lines=ACCESS+GRANTED.;KEEP+LEARNING.+KEEP+BUILDING.;SECURITY+IS+EVERYONE'S+RESPONSIBILITY." />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=SECURITY+IS+NOT+A+FEATURE.;IT'S+A+FOUNDATION.;BUILD.+BREAK.+LEARN.+SECURE." />
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,40:003B5C,100:020617&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=140&section=footer&animation=twinkling"/>
 
 </div>

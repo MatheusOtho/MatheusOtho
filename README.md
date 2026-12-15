@@ -1,117 +1,72 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0B1F3A,100:075985&text=MATHEUS%20OTHO&fontColor=E0F2FE&fontSize=48&fontAlignY=38&desc=APPLICATION%20SECURITY%20%2F%20DEVSECOPS&descAlignY=58&descSize=14&animation=fadeIn"/>
+# Olá, eu sou o Matheus Otho 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Exploring+Application+Security;Learning+Secure+Software+Development;Building+%7C+Learning+%7C+Securing" alt="Typing SVG"/>
+**Segurança Cibernética | Análise e Desenvolvimento de Sistemas | AppSec & DevSecOps**
 
-<br/>
-
-<img src="https://img.shields.io/badge/FOCUS-APPLICATION_SECURITY-0EA5E9?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/INTEREST-DEVSECOPS-22C55E?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING-64748B?style=flat-square&labelColor=020617"/>
-
-</div>
-
-<br/>
-
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  USER       : MATHEUS OTHO                                    │
-│  ROLE       : CYBERSECURITY STUDENT                           │
-│  DIRECTION  : APPSEC / DEVSECOPS                              │
-│  MINDSET    : BUILD SECURE. THINK DIFFERENT.                  │
-└──────────────────────────────────────────────────────────────┘
-```
-
-## `01` / ABOUT ME
-
-<img align="right" width="150" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
-
-I'm a technology student focused on the intersection of **Software Development and Cybersecurity**.
-
-Currently pursuing studies in Systems Analysis and Development and Cybersecurity, developing technical skills to understand, build and secure modern applications.
-
-- `01` — Application Security
-- `02` — Secure Software Development
-- `03` — Web Security & OWASP Top 10
-- `04` — Automation with Python
-- `05` — DevSecOps practices
-
-<br clear="right"/>
-
----
-
-## `02` / TECH STACK
-
-<div align="center">
-
-### DEVELOPMENT
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,tailwind&theme=dark" />
-
-### ENVIRONMENT & TOOLS
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,bash&theme=dark" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-otho)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MatheusOtho)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusotho@gmail.com)
 
 </div>
 
 ---
 
-## `03` / CYBERSECURITY INTERESTS
+### 👨‍💻 Sobre mim
 
-<div align="center">
+Estudante de **Segurança Cibernética** na **FIAP** e **Análise e Desenvolvimento de Sistemas** na **UniFECAF**, com experiência prática em suporte de TI e desenvolvimento web. 
 
-| DOMAIN | FOCUS |
-|:---|:---|
-| APPLICATION SECURITY | Secure application development |
-| WEB SECURITY | OWASP Top 10 & vulnerabilities |
-| DEVSECOPS | Security throughout the SDLC |
-| AUTOMATION | Python scripting |
-| SYSTEMS | Linux & networking |
+Foco meus estudos e projetos na interseção entre desenvolvimento e segurança, explorando **Segurança de Aplicações (AppSec)**, **DevSecOps**, automação e boas práticas de codificação segura (*Secure SDLC*).
 
-</div>
-
----
-
-## `04` / FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/MatheusOtho/fiberglass-site">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MatheusOtho&repo=fiberglass-site&theme=tokyonight&hide_border=true"/>
-</a>
-
-<a href="https://github.com/MatheusOtho/ColetorVagasAna">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MatheusOtho&repo=ColetorVagasAna&theme=tokyonight&hide_border=true"/>
-</a>
-
-</div>
+- 🎓 **Formação:**
+  - Tecnólogo em Segurança Cibernética – **FIAP** *(Previsão: 07/2028)*
+  - Tecnólogo em Análise e Desenvolvimento de Sistemas – **UniFECAF** *(Previsão: 12/2028)*
+- 💼 **Atuação:** Auxiliar de TI / Desenvolvedor na **Otho Esculturas**
+- 📍 **Localização:** Itapecerica da Serra – SP, Brasil
+- 🛡️ **Interesses:** AppSec, DevSecOps, Linux, Redes e Automação com Python
 
 ---
 
-## `05` / GITHUB ANALYTICS
+### 🛠️ Tecnologias & Ferramentas
 
-<div align="center">
+**Linguagens**
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=22C55E&text_color=CBD5E1&ring_color=38BDF8&include_all_commits=true"/>
+**Frameworks & Desenvolvimento**
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" />
+</p>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1"/>
-
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusOtho&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8"/>
-
-</div>
+**Sistemas, Segurança & Ferramentas**
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP Top 10" />
+</p>
 
 ---
 
+### 📜 Certificações & Cursos
+
+- 🔐 **Introduction to Cybersecurity** – Cisco Networking Academy
+- 🐙 **Git e GitHub** – Udemy
+- 📊 **Excel Avançado** – SENAI
+
+---
+
+### 📊 Estatísticas no GitHub
+
 <div align="center">
-
-### `ACCESS GRANTED`
-
-**Building today. Securing tomorrow.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,100:020617&height=100&section=footer"/>
-
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&langs_count=6&theme=tokyonight" />
 </div>

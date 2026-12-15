@@ -59,7 +59,7 @@ Undergraduate studies focused on cybersecurity, systems, networks, and informati
 
 **Analysis and Systems Development**
 
-In progress
+2026 – 2028 *(Expected)*
 
 Studying software development, programming logic, databases, and systems.
 
@@ -190,11 +190,15 @@ My current learning roadmap:
 
 ---
 
-## `> connect`
+## `> current_mission`
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=1000&color=38A5FF&center=true&vCenter=true&width=500&lines=Have+a+project+in+mind%3F;Let's+talk+about+cybersecurity." alt="Connect animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=38A5FF&center=true&vCenter=true&width=650&lines=Building+knowledge+in+Application+Security;Exploring+secure+software+development;Working+towards+AppSec+%26+DevSecOps" alt="Current mission" />
+
+<br/><br/>
+
+**Focused on learning, building, and understanding how to make software more secure.**
 
 <br/>
 
@@ -208,9 +212,10 @@ My current learning roadmap:
 <br/><br/>
 
 ```bash
-> Connection established.
-> Thanks for visiting my profile.
-> Keep learning. Keep building. Keep securing.
+> Profile status: Active
+> Main direction: Application Security
+> Secondary direction: DevSecOps
+> Learning never stops.
 ```
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0877FF,50:0B1F45,100:050816&height=110&section=footer" />

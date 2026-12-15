@@ -1,126 +1,117 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=32&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=900&lines=MATHEUS+OTHO;Future+AppSec+Engineer;Future+DevSecOps+Engineer;Secure+Code+%7C+Secure+Pipelines;Building+Security+Into+Software" />
+```txt
+███╗   ███╗ █████╗ ████████╗██╗  ██╗███████╗██╗   ██╗███████╗
+████╗ ████║██╔══██╗╚══██╔══╝██║  ██║██╔════╝██║   ██║██╔════╝
+██╔████╔██║███████║   ██║   ███████║█████╗  ██║   ██║███████╗
+██║╚██╔╝██║██╔══██║   ██║   ██╔══██║██╔══╝  ██║   ██║╚════██║
+██║ ╚═╝ ██║██║  ██║   ██║   ██║  ██║███████╗╚██████╔╝███████║
+╚═╝     ╚═╝╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚══════╝
+```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:00D9FF,100:6E40C9&height=220&section=header&text=MATHEUS%20OTHO&fontSize=50&fontColor=FFFFFF&animation=fadeIn"/>
-
-</div>
-
----
-
-<div align="center">
-
-https://komarev.com/ghpvc/?username=MatheusOtho&color=00D9FF&style=for-the-badge
-
-https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=00D9FF
-
-https://img.shields.io/badge/AppSec-00D9FF?style=for-the-badge
-
-https://img.shields.io/badge/DevSecOps-6E40C9?style=for-the-badge
-
-https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=32&duration=2500&pause=1000&color=00F7FF&center=true&vCenter=true&random=false&width=1000&lines=FUTURE+APPLICATION+SECURITY+ENGINEER;FUTURE+DEVSECOPS+ENGINEER;SECURITY+%7C+AUTOMATION+%7C+CLOUD;BUILDING+SECURE+SYSTEMS+FROM+DAY+ONE;WELCOME+TO+THE+CYBERSPACE" />
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00F7FF,50:6E00FF,100:FF00FF&section=header"/>
 
-# 👨‍💻 whoami
+# ⚡ NEURAL PROFILE
 
-```bash
-┌──(matheus㉿security)-[~/career]
-└─$ cat profile.txt
+```yaml
+alias: Matheus Otho
 
-Name: Matheus Otho
+status:
+  online: true
+  caffeine: required
+  compiling_dreams: true
 
-Role:
-Future Application Security Engineer
+career_path:
+  primary: Application Security
+  secondary: DevSecOps
 
-Goal:
-Build secure software from day one.
+mission:
+  Build secure software
+  Automate security
+  Break vulnerabilities before attackers do
 
-Special Interests:
-- Application Security
-- DevSecOps
-- OWASP Top 10
-- Secure SDLC
-- Cloud Security
-- Security Automation
-
-Current Mission:
-Turn security into a development practice,
-not an afterthought.
+currently_learning:
+  - OWASP Top 10
+  - Secure SDLC
+  - Cloud Security
+  - CI/CD Security
+  - Threat Modeling
 ```
 
 ---
 
-# ⚔️ My Focus
+# 🧬 CYBER ARSENAL
 
 <div align="center">
 
-```text
-     ┌──────────────────────┐
-     │     APPLICATION      │
-     │      SECURITY        │
-     └──────────┬───────────┘
-                │
-                ▼
-     ┌──────────────────────┐
-     │      DEVSECOPS       │
-     └──────────┬───────────┘
-                │
-                ▼
-     ┌──────────────────────┐
-     │   SECURE SOFTWARE    │
-     └──────────────────────┘
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,git,github,linux,mysql,bash,vscode&theme=dark" />
+
+</div>
+
+---
+
+# 🔮 TARGET SPECIALIZATION
+
+<div align="center">
+
+```txt
+╔══════════════════════════════════════════════════════╗
+║                                                      ║
+║          APPLICATION SECURITY (APPSEC)              ║
+║                      ▲                               ║
+║                      │                               ║
+║                      │                               ║
+║                      ▼                               ║
+║                 DEVSECOPS                            ║
+║                      ▲                               ║
+║                      │                               ║
+║                      ▼                               ║
+║             CLOUD SECURITY                           ║
+║                                                      ║
+╚══════════════════════════════════════════════════════╝
 ```
 
 </div>
 
 ---
 
-# 🚀 Tech Arsenal
+# 🛰️ SYSTEM METRICS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,nodejs,html,css,git,github,linux,mysql,vscode&perline=6"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&theme=radical&hide_border=true&bg_color=00000000"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&theme=radical&hide_border=true&bg_color=00000000"/>
 
 </div>
 
 ---
 
-# 📊 GitHub Stats
+# 🔥 COMMIT FREQUENCY
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&theme=tokyonight&show_icons=true&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=MatheusOtho&theme=radical&hide_border=true&background=00000000"/>
 
 </div>
 
 ---
 
-# 🔥 Consistency
+# 🏆 CYBER ACHIEVEMENTS
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=MatheusOtho&theme=tokyonight&hide_border=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=MatheusOtho&theme=algolia&column=4&margin-w=15&margin-h=15&no-frame=true"/>
 
 </div>
 
 ---
 
-# 🏆 Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=MatheusOtho&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15"/>
-
-</div>
-
----
-
-# 🐍 Contribution Snake
+# 🐍 NETWORK ACTIVITY
 
 <div align="center">
 
@@ -130,42 +121,54 @@ not an afterthought.
 
 ---
 
-# 🎯 2027 Goals
+# 🎭 ACTIVE PROCESSES
 
-```yaml
-appsec:
-  - Learn SAST
-  - Learn DAST
-  - Learn Threat Modeling
-  - Master OWASP Top 10
+```bash
+[✓] Learning Application Security
 
-devsecops:
-  - CI/CD Security
-  - GitHub Actions Security
-  - Container Security
-  - Cloud Security
+[✓] Studying DevSecOps
 
-development:
-  - Build Secure Applications
-  - Contribute to Open Source
+[✓] Building Projects
+
+[✓] Exploring Linux
+
+[✓] Improving Automation Skills
+
+[✓] Expanding Cloud Knowledge
+
+[ ] Sleeping
 ```
 
 ---
 
-# 🌐 Connect
+# ☣ SECURITY PHILOSOPHY
+
+```txt
+Security is not a feature.
+
+Security is not a final step.
+
+Security is not a scanner.
+
+Security is a mindset.
+```
+
+---
+
+# 🌐 UPLINKS
 
 <div align="center">
 
 <a href="https://linkedin.com/in/matheus-otho">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LINKEDIN-00F7FF?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 
 <a href="mailto:matheusotho@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/EMAIL-FF00FF?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/MatheusOtho">
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/badge/GITHUB-6E00FF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
@@ -174,14 +177,8 @@ development:
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=22&pause=2000&color=00F7FF&center=true&vCenter=true&repeat=true&width=900&lines=%E2%96%B6+INITIALIZING+SECURITY+MINDSET...;%E2%96%B6+LOADING+APPSEC+KNOWLEDGE...;%E2%96%B6+CONNECTING+TO+DEVSECOPS+PIPELINE...;%E2%96%B6+MISSION+ACTIVE..." />
 
 </div>
 
----
-
-<div align="center">
-
-### 🛡️ Security should be built in, not bolted on.
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FF00FF,50:6E00FF,100:00F7FF&section=footer"/>

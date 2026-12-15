@@ -1,117 +1,171 @@
+# █▓▒░ CYBERSECURITY STUDENT | DEVELOPER | FUTURE APPSEC ENGINEER ░▒▓█
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00FF9C&center=true&vCenter=true&width=900&lines=Hello+World+%F0%9F%91%8B;I'm+Matheus+Otho;Cybersecurity+Student;Web+Developer;Future+AppSec+%26+DevSecOps+Engineer" alt="Typing SVG" />
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0B1F3A,100:075985&text=MATHEUS%20OTHO&fontColor=E0F2FE&fontSize=48&fontAlignY=38&desc=APPLICATION%20SECURITY%20%2F%20DEVSECOPS&descAlignY=58&descSize=14&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Exploring+Application+Security;Learning+Secure+Software+Development;Building+%7C+Learning+%7C+Securing" alt="Typing SVG"/>
-
-<br/>
-
-<img src="https://img.shields.io/badge/FOCUS-APPLICATION_SECURITY-0EA5E9?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/INTEREST-DEVSECOPS-22C55E?style=flat-square&labelColor=020617"/>
-<img src="https://img.shields.io/badge/STATUS-LEARNING-64748B?style=flat-square&labelColor=020617"/>
+![Profile Views](https://komarev.com/ghpvc/?username=MatheusOtho&label=PROFILE+VIEWS&color=00ff99&style=for-the-badge)
 
 </div>
 
-<br/>
+---
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  USER       : MATHEUS OTHO                                    │
-│  ROLE       : CYBERSECURITY STUDENT                           │
-│  DIRECTION  : APPSEC / DEVSECOPS                              │
-│  MINDSET    : BUILD SECURE. THINK DIFFERENT.                  │
-└──────────────────────────────────────────────────────────────┘
+```bash
+> whoami
+
+Matheus Otho
+Cybersecurity Student
+Web Developer
+Security Enthusiast
+Currently learning: AppSec | DevSecOps | Cloud Security
+Location: São Paulo, Brazil
 ```
 
-## `01` / ABOUT ME
+---
 
-<img align="right" width="150" src="https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif"/>
+## ⚡ About Me
 
-I'm a technology student focused on the intersection of **Software Development and Cybersecurity**.
+🔹 Cybersecurity student focused on secure software development.
 
-Currently pursuing studies in Systems Analysis and Development and Cybersecurity, developing technical skills to understand, build and secure modern applications.
+🔹 Passionate about Application Security (AppSec), DevSecOps, Web Security and Ethical Hacking.
 
-- `01` — Application Security
-- `02` — Secure Software Development
-- `03` — Web Security & OWASP Top 10
-- `04` — Automation with Python
-- `05` — DevSecOps practices
+🔹 Building projects with modern web technologies while studying secure development practices.
 
-<br clear="right"/>
+🔹 Always exploring new ways to automate, protect and improve applications.
+
+🔹 Linux enthusiast and open-source supporter.
 
 ---
 
-## `02` / TECH STACK
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,javascript,typescript,html,css" />
+</p>
+
+### 🚀 Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nodejs,git,github,vscode" />
+</p>
+
+### 🔐 Cybersecurity
+
+<p>
+<img src="https://skillicons.dev/icons?i=linux,bash" />
+</p>
+
+- OWASP Top 10
+- Secure Coding
+- Network Fundamentals
+- Information Security
+- API Security Fundamentals
+
+### 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+---
+
+## 🎯 Current Mission
+
+```yaml
+learning:
+  - Web Application Security
+  - DevSecOps
+  - Cloud Security
+  - API Security
+  - Linux Hardening
+
+building:
+  - Secure Web Applications
+  - Personal Cybersecurity Labs
+  - Open Source Projects
+
+goal:
+  - Become an Application Security Engineer
+```
+
+---
+
+## 📈 GitHub Analytics
 
 <div align="center">
 
-### DEVELOPMENT
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&theme=chartreuse-dark&hide_border=true"/>
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,html,css,tailwind&theme=dark" />
-
-### ENVIRONMENT & TOOLS
-
-<img src="https://skillicons.dev/icons?i=linux,git,github,vscode,bash&theme=dark" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&theme=chartreuse-dark&hide_border=true"/>
 
 </div>
 
 ---
 
-## `03` / CYBERSECURITY INTERESTS
+## 🔥 GitHub Streak
 
 <div align="center">
 
-| DOMAIN | FOCUS |
-|:---|:---|
-| APPLICATION SECURITY | Secure application development |
-| WEB SECURITY | OWASP Top 10 & vulnerabilities |
-| DEVSECOPS | Security throughout the SDLC |
-| AUTOMATION | Python scripting |
-| SYSTEMS | Linux & networking |
+<img src="https://streak-stats.demolab.com?user=MatheusOtho&theme=chartreuse-dark&hide_border=true"/>
 
 </div>
 
 ---
 
-## `04` / FEATURED PROJECTS
+## 🏴‍☠️ Cybersecurity Interests
 
-<div align="center">
+```text
+[██████████] Application Security
+[████████░░] DevSecOps
+[███████░░░] Cloud Security
+[███████░░░] Threat Detection
+[██████░░░░] Pentesting
+[██████░░░░] Secure Coding
+```
 
-<a href="https://github.com/MatheusOtho/fiberglass-site">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MatheusOtho&repo=fiberglass-site&theme=tokyonight&hide_border=true"/>
+---
+
+## 🎓 Certifications
+
+✅ Introduction to Cybersecurity - Cisco Networking Academy
+
+✅ Git & GitHub
+
+✅ Advanced Excel
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/MatheusOtho">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00ff99"/>
 </a>
 
-<a href="https://github.com/MatheusOtho/ColetorVagasAna">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=MatheusOtho&repo=ColetorVagasAna&theme=tokyonight&hide_border=true"/>
+<a href="https://linkedin.com/in/matheus-otho">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</div>
+<a href="mailto:matheusotho@gmail.com">
+<img src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=00ff99"/>
+</a>
 
----
-
-## `05` / GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MatheusOtho&show_icons=true&hide_border=true&bg_color=020617&title_color=38BDF8&icon_color=22C55E&text_color=CBD5E1&ring_color=38BDF8&include_all_commits=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusOtho&layout=compact&hide_border=true&bg_color=020617&title_color=38BDF8&text_color=CBD5E1"/>
-
-<br/>
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusOtho&theme=tokyonight&hide_border=true&background=020617&ring=38BDF8&fire=22C55E&currStreakLabel=38BDF8"/>
-
-</div>
+</p>
 
 ---
 
 <div align="center">
 
-### `ACCESS GRANTED`
+```diff
++ Secure Code
++ Keep Learning
++ Break Things Safely
++ Build Things Better
+```
 
-**Building today. Securing tomorrow.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:075985,100:020617&height=100&section=footer"/>
+### "Security is not a product, but a process."
 
 </div>

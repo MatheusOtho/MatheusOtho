@@ -1,25 +1,70 @@
-![Matheus Otho — Software Engineering, DevSecOps, GRC and IT Audit](assets/intro.svg)
+![Matheus Otho — Software Engineering, DevSecOps, GRC & IT Audit](assets/hero.svg)
 
-[![LinkedIn](assets/network.svg)](https://www.linkedin.com/in/matheus-otho) [![Email](assets/mail.svg)](mailto:matheusotho@gmail.com)
+<p align="center">
+  <strong>🟢 Open to internships · São Paulo, Brazil</strong><br><br>
+  <a href="https://www.linkedin.com/in/matheus-otho"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:matheusotho@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" alt="Email"></a>
+</p>
 
-I build responsive websites and study **Cybersecurity at FIAP** and **Systems Analysis and Development at UniFECAF**. I’m looking for an internship in secure development, automation, or IT audit.
+## `~/about`
 
-### What I’m working on
+I study **Cybersecurity at FIAP** and **Systems Analysis and Development at UniFECAF**. At Otho Esculturas, I’m rebuilding the company website with React, TypeScript and Tailwind CSS while handling day-to-day IT support.
 
-- **Engineering & DevSecOps** · I’m learning to build REST APIs with Flask and automate checks with GitHub Actions.
-- **GRC & IT audit** · Reviewing invoices and contracts in finance got me interested in controls. I’m now studying IT risk, COBIT, and ISO 27001.
+As a finance apprentice, I reviewed invoices and contracts. Today, I’m interested in how **DevSecOps and IT audit** intersect. How can a team show that a code change was reviewed, tested and approved before release?
 
-### Tools I use
+![](assets/signal.svg)
 
-<img src="assets/web.svg" width="228" alt="React, JavaScript, Tailwind CSS"> <img src="assets/workflow.svg" width="304" alt="Python, Git, Excel, Power BI">
+## `~/toolkit`
 
-### Explore my code
+**Languages & web development**
 
-[**rebecanails**](https://github.com/MatheusOtho/rebecanails) · JavaScript  
-[**Information security with Python**](https://github.com/MatheusOtho/Seg.-da-Informa-o-com-Python) · TCP clients and servers, hashing, and threading exercises
+![Python, JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS](https://skillicons.dev/icons?i=py,js,ts,react,html,css,tailwind)
 
-### GitHub activity
+**Tools & systems**
 
-[![GitHub activity and contributions](assets/activity.svg)](https://github.com/MatheusOtho?tab=overview)
+![Git, GitHub, VS Code, Linux, Windows](https://skillicons.dev/icons?i=git,github,vscode,linux,windows)
 
-Itapecerica da Serra, Brazil · Intermediate English · [Get in touch](mailto:matheusotho@gmail.com)
+**Data & reporting** · Excel · Power BI · Microsoft Office
+
+## `~/learning`
+
+![Flask, GitHub Actions, Docker, Kubernetes, Terraform, AWS](https://skillicons.dev/icons?i=flask,githubactions,docker,kubernetes,terraform,aws)
+
+| Focus | What I’m studying |
+| --- | --- |
+| Software Engineering | REST APIs with Flask and SQL |
+| DevSecOps & AppSec | CI/CD, secure development and the OWASP Top 10 |
+| GRC & IT Audit | Risk assessment, internal controls and ITGC |
+| Governance & Standards | COBIT, COSO, ITIL, ISO 27001 and NIST CSF |
+
+![](assets/signal.svg)
+
+## `~/code`
+
+[Rebeca Nails](https://github.com/MatheusOtho/rebecanails) · JavaScript  
+[Information Security with Python](https://github.com/MatheusOtho/Seg.-da-Informa-o-com-Python) · TCP clients and servers, hashing and threading exercises
+
+[View my GitHub activity →](https://github.com/MatheusOtho?tab=overview)
+
+<details>
+<summary><strong>🎓 Selected courses</strong></summary>
+
+- Introduction to Cybersecurity · Cisco · 6 hours
+- Information Security with Python · DIO · 5 hours
+- Advanced Excel · SENAI · 80 hours
+
+</details>
+
+<details>
+<summary><strong>🇧🇷 Sobre mim em português</strong></summary>
+
+Estudo **Segurança Cibernética na FIAP** e **Análise e Desenvolvimento de Sistemas na UniFECAF**. Na Otho Esculturas, desenvolvo o novo site da empresa com React, TypeScript e Tailwind CSS e cuido do suporte de TI.
+
+Minha experiência como aprendiz financeiro, conferindo notas fiscais e contratos, despertou meu interesse por controles internos. Hoje estudo como integrar verificações de segurança ao desenvolvimento e como registrar evidências de que cada alteração foi revisada, testada e aprovada.
+
+Busco **estágio em Engenharia de Software, DevSecOps, GRC, Auditoria de TI ou Controles Internos**.
+
+[LinkedIn](https://www.linkedin.com/in/matheus-otho) · [E-mail](mailto:matheusotho@gmail.com)
+
+</details>

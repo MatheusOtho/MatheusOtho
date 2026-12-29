@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="title">
+<title id="title">Matheus Otho • Software Engineering + DevSecOps • GRC + IT Audit</title>
+<defs>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#18313a" opacity=".6"/></pattern>
+<radialGradient id="halo"><stop stop-color="#06444c"/><stop offset="1" stop-color="#061019"/></radialGradient>
+<linearGradient id="ink"><stop stop-color="#58ffc4"/><stop offset="1" stop-color="#54dcff"/></linearGradient>
+<style>
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:.2}}
+.ring{transform-origin:833px 150px;animation:orbit 26s linear infinite}.reverse{animation-direction:reverse;animation-duration:38s}.cursor{animation:blink 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.ring,.cursor{animation:none}}
+</style></defs>
+<rect width="1000" height="300" rx="20" fill="#061019"/>
+<circle cx="833" cy="150" r="238" fill="url(#halo)"/><rect width="1000" height="300" rx="20" fill="url(#grid)"/>
+<g fill="none" stroke="#63ffcf"><path d="M24 54V24H54M946 276H976V246" stroke-width="3"/>
+<g class="ring"><circle cx="833" cy="150" r="119" stroke-dasharray="2 9"/><circle cx="833" cy="31" r="5" fill="#63ffcf"/></g>
+<circle class="ring reverse" cx="833" cy="150" r="98" stroke="#55dcff" stroke-width="2" stroke-dasharray="110 22 30 43"/>
+<path d="M760 181V119L788 151 816 119V181M845 119H887L902 134V166L887 181H845L830 166V134Z" stroke="url(#ink)" stroke-width="10" stroke-linejoin="bevel"/></g>
+<g font-family="monospace" fill="#5bffcc"><text x="60" y="68" font-size="19" letter-spacing="2">~/matheusotho $ whoami</text><rect class="cursor" x="352" y="51" width="10" height="20"/>
+<text x="55" y="151" font-size="78" font-family="Arial,sans-serif" font-weight="bold" letter-spacing="-3" fill="#effaff">Matheus Otho</text>
+<text x="60" y="205" font-size="24" fill="url(#ink)">Software Engineering + DevSecOps</text><text x="60" y="243" font-size="24" fill="#b4cfde">GRC + IT Audit + Internal Controls</text></g></svg>

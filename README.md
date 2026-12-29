@@ -2,6 +2,7 @@
 
 <p align="center">
   <strong>🟢 Open to internships · São Paulo, Brazil</strong><br><br>
+  <img src="https://komarev.com/ghpvc/?username=MatheusOtho&amp;label=PROFILE+VIEWS&amp;color=087f72&amp;style=flat-square" alt="Profile views"><br><br>
   <a href="https://www.linkedin.com/in/matheus-otho"><img src="https://skillicons.dev/icons?i=linkedin" width="36" alt="LinkedIn"></a>
   &nbsp;
   <a href="mailto:matheusotho@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="36" alt="Email"></a>
@@ -39,13 +40,6 @@ As a finance apprentice, I reviewed invoices and contracts. Today, I’m interes
 | Governance & Standards | COBIT, COSO, ITIL, ISO 27001 and NIST CSF |
 
 ![](assets/signal.svg)
-
-## `~/code`
-
-[Rebeca Nails](https://github.com/MatheusOtho/rebecanails) · JavaScript  
-[Information Security with Python](https://github.com/MatheusOtho/Seg.-da-Informa-o-com-Python) · TCP clients and servers, hashing and threading exercises
-
-[View my GitHub activity →](https://github.com/MatheusOtho?tab=overview)
 
 <details>
 <summary><strong>🎓 Selected courses</strong></summary>
